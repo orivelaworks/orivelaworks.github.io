@@ -105,3 +105,14 @@
 @media(max-width:460px){
   .wrap > .quick-features .quick-grid{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Keep the brand and Korean words readable when the language menu wraps. */
+.brand{white-space:nowrap}
+.navlinks{row-gap:8px}
+:lang(ko) h1,:lang(ko) h2,:lang(ko) h3,:lang(ko) p{
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+@media(min-width:1100px){
+  .navlinks{column-gap:16px}
+}
